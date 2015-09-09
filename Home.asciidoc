@@ -31,11 +31,57 @@ Foreground: 4d606f
 Padding: 4mm 4mm 4mm 4mm
 Font: SansSourcePro-Light.ttf small
 ----
-. SignUpLabel
-. SignUpButton
-. SignUpForm
-. SignUpNorth
-. WhiteFill
-. SignUpCenter
+. SignUpLabel : Only used for "+1" before phone.  Should be same style as SignUpFields
++
+----
+Foreground: 4d606f
+Background: ffffff
+Transparency: 255
+Padding: 2mm 2mm 2mm 2mm
+Margin: 1px 1px 1px 1px  
+  # (effectively produces gray border since container fields will be in 
+  # 'SignUpCenter' container which has gray background)
+Font: SansSourcePro-Light.ttf medium
+----
+. SignUpButton : For bottom pink "Get Started Button"
++
+----
+Foreground: ffffff
+Background: f73267
+Transparency: 255
+Alignment: Center
+Padding: 2mm 2mm 2mm 2mm
+Margin: 0 0 0 0 
+Font: SansSourcePro-Light.ttf medium
+----
+. SignUpForm - The Form
++
+----
+Background type: IMAGE_TILE_BOTH
+Background image: signup-form-bg.png  
+  #(exported from "image" and first "background" layer in 
+  # the "6" the screen group of iOS UI-Kit.psd)
+Derive: Form
+----
+. SignUpNorth - Container for the top photo button.  Adds some padding:
++
+----
+Padding: 0 0 4mm 4mm
+----
+. WhiteFill - Wrapper for the center container, since center is gray to effect borders on white text fields.
++
+----
+Background: ffffff
+Transparency: 255
+Padding: 0 0 0 0
+Margin: 0 0 0 0
+----
+. SignUpCenter : Gray background to go behind the SignUpFields to give effect of gray border:
++
+----
+Background: f6f6f6
+Transparency: 255
+Padding: 0 0 0 0
+----
 
 Step 
