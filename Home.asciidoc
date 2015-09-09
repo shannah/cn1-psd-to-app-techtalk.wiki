@@ -84,4 +84,24 @@ Transparency: 255
 Padding: 0 0 0 0
 ----
 
-Step 
+Step 6: Override Built-in Styles
+
+The title bar is just automatically placed in our app.  We don't create it for our components - so we need to use the Component Inspector in the simulator to find out which UIIDs need to be overridden.
+
+. Title
++
+----
+Font: SansSourcePro-Light.ttf medium
+----
+. TitleArea
++
+----
+Background type: NONE
+Transparency : 0
+----
+. TitleCommand
++
+----
+Font: SansSourcePro-Light.ttf medium
+Foreground: f73267
+----
