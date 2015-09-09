@@ -1,0 +1,4 @@
+Step 1: Set up component hierarchy to match design
+
+https://gist.github.com/shannah/619564571c90ab40dd89[SignUpForm.java]
+
