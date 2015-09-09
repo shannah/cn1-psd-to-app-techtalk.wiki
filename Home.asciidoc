@@ -2,3 +2,40 @@ Step 1: Set up component hierarchy to match design
 
 https://gist.github.com/shannah/619564571c90ab40dd89[SignUpForm.java]
 
+Step 2: Export Assets from Photoshop
+
+Step 3: Import Multi-Images into Theme
+
+Step 4: Tag components with UIIDs so they can be styled by theme.
+
+https://gist.github.com/shannah/be08fb5bc1befee081e9[SignUpForm.java]
+
+Step 5: Define Custom Styles
+
+. *SignUpField* - For text fields:
++
+----
+Foreground: 4d606f
+Background: ffffff
+Transparency: 255
+Padding: 2mm 2mm 2mm 2mm
+Margin: 1px 1px 1px 1px  
+  # (effectively produces gray border since container fields will be in 
+  # 'SignUpCenter' container which has gray background)
+Font: SansSourcePro-Light.ttf medium
+----
+. SignupFieldHint - For label that shows hint when text fields empty:
++
+----
+Foreground: 4d606f
+Padding: 4mm 4mm 4mm 4mm
+Font: SansSourcePro-Light.ttf small
+----
+. SignUpLabel
+. SignUpButton
+. SignUpForm
+. SignUpNorth
+. WhiteFill
+. SignUpCenter
+
+Step 
